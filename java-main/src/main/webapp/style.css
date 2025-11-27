@@ -1,0 +1,119 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6f9;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.navbar {
+    width: 100%;
+    padding: 15px 30px;
+    background: #2d3436;
+    color: #fff;
+    display: flex;
+    justify-content: space-between;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+.logout-btn {
+    background: crimson;
+    padding: 8px 15px;
+    border-radius: 4px;
+    text-decoration: none;
+    color: white;
+}
+
+.container {
+    width: 70%;
+    background: #fff;
+    padding: 30px;
+    margin-top: 30px;
+    border-radius: 8px;
+    box-shadow: 0 3px 20px rgba(0,0,0,0.1);
+}
+
+.add-form {
+    display: flex;
+    gap: 10px;
+}
+
+.add-form input {
+    width: 80%;
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #bbb;
+}
+
+button {
+    padding: 10px 20px;
+    border: none;
+    background: #0984e3;
+    color: #fff;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.task-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.task-table th {
+    background: #2d3436;
+    color: white;
+    padding: 12px;
+}
+
+.task-table td {
+    border-bottom: 1px solid #ddd;
+    padding: 10px;
+}
+
+.pending {
+    color: orange;
+    font-weight: bold;
+}
+
+.completed {
+    color: green;
+    font-weight: bold;
+}
+
+.btn {
+    padding: 6px 10px;
+    text-decoration: none;
+    border-radius: 5px;
+    color: white;
+}
+
+.complete {
+    background: seagreen;
+}
+
+.delete {
+    background: crimson;
+}
+
+.login-container {
+    margin-top: 100px;
+    width: 350px;
+    padding: 30px;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.1);
+}
+
+.login-container input {
+    width: 100%;
+    margin-top: 10px;
+    padding: 12px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+.error {
+    color: red;
+    margin-top: 10px;
+}
